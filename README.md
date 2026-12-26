@@ -35,19 +35,26 @@ MCA Student | AI/ML Enthusiast | Software Developer
 | Student Attendance App | Android, Firebase |
 | Smart Medicine Reminder | Android Studio |
 
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" />
+<img src="https://github-readme-stats.vercel.app/api?username=ArnabKarmakarDev&show_icons=true&theme=tokyonight&hide_border=true"/>
 </p>
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArnabKarmakarDev&layout=compact&theme=tokyonight"/>
 </p>
+
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=ArnabKarmakarDev&theme=tokyonight"/>
+</p>
+
 
 ## 📈 Contribution Activity
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ArnabKarmakarDev&theme=tokyo-night&hide_border=true"/>
+
 
 ## 🤝 Connect With Me
 
