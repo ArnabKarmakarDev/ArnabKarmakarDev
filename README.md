@@ -59,7 +59,7 @@ MCA Student | AI/ML Enthusiast | Software Developer
 ## 🤝 Connect With Me
 
 - LinkedIn: YOUR_LINKEDIN_URL
-- Email: YOUR_EMAIL
+- Email: arnabpurulia123@gmail.com
 
 ---
 
